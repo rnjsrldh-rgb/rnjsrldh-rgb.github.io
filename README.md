@@ -25,16 +25,19 @@ sangolae-homepage/
     └─ gowun-batang-700.woff2
 ```
 
-## 올리기 전에 바꿀 것 — 도메인
+## 배포 주소
 
-지금 `index.html`, `robots.txt`, `sitemap.xml`에는 임시 주소 `https://sangolae-geoje.com/` 이 들어 있습니다.
-실제 주소가 정해지면 아래를 모두 그 주소로 바꿔 주세요. (예: `https://sangolae.co.kr/`)
+- 라이브 사이트: **https://rnjsrldh-rgb.github.io/sangolae-geoje/**
+- 저장소: https://github.com/rnjsrldh-rgb/sangolae-geoje (공개, `main` 브랜치 루트 → GitHub Pages)
+
+`index.html`, `robots.txt`, `sitemap.xml` 안의 주소는 위 GitHub Pages 주소로 모두 바꿔 두었습니다.
 
 - `index.html` : `<link rel="canonical">`, `og:url`, `og:image`, `twitter:image`, JSON-LD 안의 `url`·`image`·`@id`
 - `robots.txt` : `Sitemap:` 줄
 - `sitemap.xml` : `<loc>`
 
-도메인 없이 무료로 시작하려면 GitHub Pages, Netlify, Vercel 같은 정적 호스팅에 폴더를 그대로 올리면 됩니다.
+나중에 산골애 자체 도메인(예: `sangolae.co.kr`)을 사서 연결하면 이 세 파일의 주소만 새 도메인으로 바꾸고,
+GitHub 저장소 Settings → Pages의 Custom domain에 새 도메인을 넣으면 됩니다.
 
 ## 호스팅 후 할 일
 
