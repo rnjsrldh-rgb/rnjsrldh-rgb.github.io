@@ -27,8 +27,8 @@ sangolae-homepage/
 
 ## 배포 주소
 
-- 라이브 사이트: **https://rnjsrldh-rgb.github.io/sangolae-geoje/**
-- 저장소: https://github.com/rnjsrldh-rgb/sangolae-geoje (공개, `main` 브랜치 루트 → GitHub Pages)
+- 라이브 사이트: **https://rnjsrldh-rgb.github.io/**
+- 저장소: https://github.com/rnjsrldh-rgb/rnjsrldh-rgb.github.io (공개, `main` 브랜치 루트 → GitHub Pages)
 
 `index.html`, `robots.txt`, `sitemap.xml` 안의 주소는 위 GitHub Pages 주소로 모두 바꿔 두었습니다.
 

@@ -29,4 +29,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://rnjsrldh-rgb.github.io/sangolae-geoje/sitemap.xml
+Sitemap: https://rnjsrldh-rgb.github.io/sitemap.xml
