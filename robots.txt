@@ -1,0 +1,32 @@
+User-agent: *
+Allow: /
+
+# 검색엔진·AI 검색 크롤러 허용 (GEO: 생성형 검색 최적화)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://rnjsrldh-rgb.github.io/sangolae-geoje/sitemap.xml

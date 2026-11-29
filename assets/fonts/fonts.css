@@ -1,0 +1,15 @@
+/* 산골애 거제고현본점 — 제목용 서체 (Gowun Batang, 실제 사용 글자만 추출한 서브셋) */
+@font-face{
+  font-family:"Gowun Batang";
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url("gowun-batang-400.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Gowun Batang";
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url("gowun-batang-700.woff2") format("woff2");
+}
